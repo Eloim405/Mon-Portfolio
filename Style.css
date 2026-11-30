@@ -1,0 +1,302 @@
+/* Variables de couleurs : Fond bleu et écriture bleu-noir */
+:root {
+    --bg-main: #dbeafe;          /* Fond bleu doux et lumineux */
+    --bg-card: #eff6ff;          /* Bleu très clair pour les cartes */
+    --bg-hero: #bfdbfe;          /* Bleu légèrement plus soutenu pour la bannière */
+    --text-dark-blue: #0a192f;   /* Bleu-noir profond pour tous les textes */
+    --accent-blue: #1d4ed8;      /* Bleu roi pour les boutons et détails */
+    --border-blue: #93c5fd;      /* Bordure bleue subtile */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-dark-blue);
+    line-height: 1.65;
+}
+
+/* Gestion de l'affichage bilingue par défaut (Français actif) */
+.lang-en {
+    display: none;
+}
+
+/* Barre de navigation */
+header {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-blue);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: 0.5px;
+    color: var(--text-dark-blue);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dark-blue);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-blue);
+}
+
+.lang-btn {
+    background-color: var(--text-dark-blue);
+    color: #eff6ff;
+    border: none;
+    padding: 0.4rem 0.85rem;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.lang-btn:hover {
+    background-color: var(--accent-blue);
+}
+
+/* Section Bienvenue (Hero) */
+.hero {
+    background-color: var(--bg-hero);
+    border-bottom: 1px solid var(--border-blue);
+    padding: 5rem 1.5rem;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.badge {
+    display: inline-block;
+    background-color: var(--bg-card);
+    color: var(--text-dark-blue);
+    border: 1px solid var(--border-blue);
+    padding: 0.35rem 1rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--text-dark-blue);
+    margin-bottom: 1rem;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-dark-blue);
+    max-width: 680px;
+    margin: 0 auto 2rem auto;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--text-dark-blue);
+    color: #eff6ff;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-blue);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--bg-card);
+    color: var(--text-dark-blue);
+    border: 1.5px solid var(--text-dark-blue);
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-main);
+    transform: translateY(-2px);
+}
+
+/* Sections générales */
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 1rem 1.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--text-dark-blue);
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--text-dark-blue);
+    padding-left: 0.85rem;
+}
+
+/* Cartes */
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-blue);
+    border-radius: 12px;
+    padding: 1.75rem;
+    box-shadow: 0 4px 12px rgba(10, 25, 47, 0.05);
+}
+
+.about-card p {
+    font-size: 1.05rem;
+    text-align: justify;
+}
+
+/* Grille Compétences */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.skill-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border-blue);
+}
+
+.skill-card ul {
+    padding-left: 1.25rem;
+}
+
+.skill-card li {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+/* Grille Projets */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-tag {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background-color: var(--bg-hero);
+    padding: 0.25rem 0.65rem;
+    border-radius: 6px;
+    margin-bottom: 0.75rem;
+}
+
+.project-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+}
+
+.project-card p {
+    font-size: 0.96rem;
+}
+
+/* Grille Contact (3 champs) */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.contact-item {
+    text-decoration: none;
+    color: var(--text-dark-blue);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-3px);
+    border-color: var(--text-dark-blue);
+}
+
+.contact-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    opacity: 0.8;
+}
+
+.contact-value {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    border-top: 1px solid var(--border-blue);
+    background-color: var(--bg-card);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Responsive mobile */
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}

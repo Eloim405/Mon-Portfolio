@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Penina Eloïm MAVOUNGOU</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <!-- Barre de navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Bienvenu</div>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="lang-fr">Accueil</a><a href="#accueil" class="lang-en">Home</a></li>
+                <li><a href="#apropos" class="lang-fr">À propos</a><a href="#apropos" class="lang-en">About</a></li>
+                <li><a href="#competences" class="lang-fr">Compétences</a><a href="#competences" class="lang-en">Skills</a></li>
+                <li><a href="#projets" class="lang-fr">Projets</a><a href="#projets" class="lang-en">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="lang-toggle" class="lang-btn" onclick="toggleLanguage()">EN</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Accueil / Bienvenue -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <span class="badge lang-fr">Recherche d'alternance • Réseaux & Télécoms</span>
+                <span class="badge lang-en">Seeking Apprenticeship • Networks & Telecoms</span>
+
+                <h1>Penina Eloïm MAVOUNGOU</h1>
+
+                <p class="tagline lang-fr">
+                    Étudiante à l'IUT de Béziers en Bachelor Universitaire de Technologie en Réseaux et Télécommunications.
+                </p>
+                <p class="tagline lang-en">
+                    First-year student at IUT de Béziers pursuing a Bachelor of Technology (BUT) in Networks and Telecommunications.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary lang-fr">Me contacter</a>
+                    <a href="#contact" class="btn-primary lang-en">Get in touch</a>
+                    <a href="#projets" class="btn-secondary lang-fr">Voir mes projets</a>
+                    <a href="#projets" class="btn-secondary lang-en">View my projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos de moi -->
+        <section id="apropos" class="container">
+            <h2 class="lang-fr">À propos de moi</h2>
+            <h2 class="lang-en">About Me</h2>
+
+            <div class="card about-card">
+                <p class="lang-fr">
+                    Je suis passionnée par la technologie, les réseaux informatiques et la cybersécurité. Mon objectif principal est de poursuivre mes études dans ce domaine qui me permettra de construire ma carrière professionnelle. Actuellement en formation technique au sein de l'IUT de Béziers, j'acquiers les compétences nécessaires en configuration réseau, administration Linux et développement web. Rigoureuse et curieuse, je recherche une alternance pour mettre mes compétences en pratique au sein d'une équipe technique et continuer à monter en compétences sur des infrastructures réelles.
+                </p>
+                <p class="lang-en">
+                    I am passionate about technology, computer networks, and cybersecurity. My main goal is to pursue my studies in this field to build my professional career. Currently enrolled in technical training at IUT de Béziers, I am acquiring essential skills in network configuration, Linux system administration, and web development. Rigorous and curious, I am looking for an apprenticeship to apply my skills within a technical team and continue growing on real-world infrastructures.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences" class="container">
+            <h2 class="lang-fr">Mes compétences</h2>
+            <h2 class="lang-en">My Skills</h2>
+
+            <div class="skills-grid">
+                <!-- Catégorie 1 : Réseaux & Système -->
+                <div class="card skill-card">
+                    <h3 class="lang-fr">Administrer les réseaux et Internet</h3>
+                    <h3 class="lang-en">Network & Internet Administration</h3>
+                    <ul>
+                        <li class="lang-fr">Configuration et dépannage des réseaux TCP/IP</li>
+                        <li class="lang-en">TCP/IP network configuration and troubleshooting</li>
+                        <li class="lang-fr">Gestion de fichiers et navigation sur un terminal</li>
+                        <li class="lang-en">Command-line terminal file management</li>
+                    </ul>
+                </div>
+
+                <!-- Catégorie 2 : Programmation -->
+                <div class="card skill-card">
+                    <h3 class="lang-fr">Programmation & Web</h3>
+                    <h3 class="lang-en">Programming & Web</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+
+                <!-- Catégorie 3 : Outils informatiques -->
+                <div class="card skill-card">
+                    <h3 class="lang-fr">Outils informatiques</h3>
+                    <h3 class="lang-en">IT & Network Tools</h3>
+                    <ul>
+                        <li>Linux Debian (VirtualBox)</li>
+                        <li>Wireshark</li>
+                        <li>Cisco Packet Tracer</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets" class="container">
+            <h2 class="lang-fr">Mes projets</h2>
+            <h2 class="lang-en">My Projects</h2>
+
+            <div class="projects-grid">
+                <!-- Projet 1 -->
+                <div class="card project-card">
+                    <span class="project-tag">SAÉ 1.01 • IUT de Béziers</span>
+                    <h3 class="lang-fr">Sensibilisation à l'hygiène informatique</h3>
+                    <h3 class="lang-en">IT Hygiene & Cybersecurity Awareness</h3>
+                    <p class="lang-fr">
+                        Conception d'un support pédagogique et d'un tutoriel scripté sur les bonnes pratiques de sécurité informatique et la protection des postes utilisateurs.
+                    </p>
+                    <p class="lang-en">
+                        Design of educational materials and a scripted tutorial covering IT security best practices and user workstation protection.
+                    </p>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="card project-card">
+                    <span class="project-tag">Lab Réseau & Système</span>
+                    <h3 class="lang-fr">Déploiement Linux Debian & Analyse de trames</h3>
+                    <h3 class="lang-en">Debian Linux Deployment & Packet Analysis</h3>
+                    <p class="lang-fr">
+                        Installation et administration de machines virtuelles Debian sous VirtualBox, configuration réseau et capture de trames HTTP/TCP-IP avec Wireshark.
+                    </p>
+                    <p class="lang-en">
+                        Installation and administration of Debian virtual machines on VirtualBox, network configuration, and HTTP/TCP-IP frame capture using Wireshark.
+                    </p>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="card project-card">
+                    <span class="project-tag">Développement Web</span>
+                    <h3 class="lang-fr">Portfolio Personnel Bilingue</h3>
+                    <h3 class="lang-en">Bilingual Personal Portfolio</h3>
+                    <p class="lang-fr">
+                        Création d'un site vitrine responsive en HTML, CSS pour présenter mon parcours en BUT R&T et ma recherche d'alternance.
+                    </p>
+                    <p class="lang-en">
+                        Creation of a responsive showcase website using HTML, CSS,to present my BUT R&T background and apprenticeship search.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="container">
+            <h2 class="lang-fr">Contact</h2>
+            <h2 class="lang-en">Contact</h2>
+
+            <div class="contact-grid">
+                <!-- Champ 1 : Email -->
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=eloimmavoungou117%40gmail.com" target="_blank" rel="noopener noreferrer" class="card contact-item" aria-label="Écrire un e-mail à eloimmavoungou117@gmail.com">
+                    <span class="contact-label lang-fr">Adresse e-mail</span>
+                    <span class="contact-label lang-en">Email Address</span>
+                    <span class="contact-value">eloimmavoungou117@gmail.com</span>
+                </a>
+
+                <!-- Champ 2 : LinkedIn -->
+                <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="card contact-item">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value lang-fr">Voir mon profil LinkedIn</span>
+                    <span class="contact-value lang-en">View my LinkedIn profile</span>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="lang-fr">© 2026 Penina Eloïm MAVOUNGOU — Mon portfolio</p>
+        <p class="lang-en">© 2026 Penina Eloïm MAVOUNGOU — My portfolio</p>
+    </footer>
+
+    <!-- Script pour basculer entre Français et Anglais -->
+    <script>
+        let currentLang = 'fr';
+
+        function toggleLanguage() {
+            const frElements = document.querySelectorAll('.lang-fr');
+            const enElements = document.querySelectorAll('.lang-en');
+            const toggleBtn = document.getElementById('lang-toggle');
+
+            if (currentLang === 'fr') {
+                frElements.forEach(el => el.style.display = 'none');
+                enElements.forEach(el => el.style.display = 'inline-block');
+                document.querySelectorAll('p.lang-en, div.lang-en').forEach(el => el.style.display = 'block');
+                document.querySelectorAll('li.lang-en').forEach(el => el.style.display = 'list-item');
+                toggleBtn.textContent = 'FR';
+                document.documentElement.lang = 'en';
+                currentLang = 'en';
+            } else {
+                enElements.forEach(el => el.style.display = 'none');
+                frElements.forEach(el => el.style.display = 'inline-block');
+                document.querySelectorAll('p.lang-fr, div.lang-fr').forEach(el => el.style.display = 'block');
+                document.querySelectorAll('li.lang-fr').forEach(el => el.style.display = 'list-item');
+                toggleBtn.textContent = 'EN';
+                document.documentElement.lang = 'fr';
+                currentLang = 'fr';
+            }
+        }
+    </script>
+
+</body>
+</html>
